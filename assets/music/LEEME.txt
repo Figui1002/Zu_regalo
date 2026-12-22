@@ -1,0 +1,2 @@
+Opcional: coloca aquí tu canción con el nombre exacto musica.mp3
+Sin ese archivo sonará una melodía suave generada por la página.

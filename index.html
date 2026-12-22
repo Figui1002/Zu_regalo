@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Nuestra Navidad</title>
+  <link rel="icon" type="image/svg+xml" href="assets/decorations/estrella.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Iconos ilustrados que se reutilizan en toda la página -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="i-carta" viewBox="0 0 64 64">
+      <rect x="6" y="14" width="52" height="38" rx="4" fill="#fff6e3" stroke="#c9a04e" stroke-width="2.5"/>
+      <path d="M7 17l25 20 25-20" fill="none" stroke="#c9a04e" stroke-width="2.5"/>
+      <circle cx="32" cy="37" r="8" fill="#8e1f34"/>
+      <path d="M32 41c-7-4-4-10 0-6 4-4 7 2 0 6z" fill="#fff6e3"/>
+    </symbol>
+    <symbol id="i-calendario" viewBox="0 0 64 64">
+      <rect x="8" y="12" width="48" height="44" rx="6" fill="#fff6e3" stroke="#c9a04e" stroke-width="2.5"/>
+      <path d="M8 18a6 6 0 016-6h36a6 6 0 016 6v7H8z" fill="#8e1f34"/>
+      <path d="M20 7v11M44 7v11" stroke="#c9a04e" stroke-width="4" stroke-linecap="round"/>
+      <text x="32" y="48" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f4d36">24</text>
+    </symbol>
+    <symbol id="i-fotos" viewBox="0 0 64 64">
+      <rect x="10" y="10" width="40" height="46" rx="2" fill="#e8d8b4" transform="rotate(-10 30 33)"/>
+      <rect x="14" y="10" width="40" height="46" rx="2" fill="#fffdf7" stroke="#c9a04e" stroke-width="2" transform="rotate(6 34 33)"/>
+      <g transform="rotate(6 34 33)">
+        <rect x="19" y="15" width="30" height="28" fill="#1f4d36"/>
+        <path d="M34 19l-10 18h20z" fill="#7fb08a"/>
+        <circle cx="43" cy="21" r="3" fill="#f2cd6b"/>
+      </g>
+    </symbol>
+    <symbol id="i-corazon" viewBox="0 0 64 64">
+      <path d="M32 55C4 38 6 14 20 12c7-1 11 4 12 7 1-3 5-8 12-7 14 2 16 26-12 43z" fill="#b52d45" stroke="#f2cd6b" stroke-width="3"/>
+      <path d="M17 22c2-4 6-4 8-3" fill="none" stroke="#fff6e3" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-historia" viewBox="0 0 64 64">
+      <path d="M32 16C24 9 12 10 6 13v38c8-3 18-2 26 4 8-6 18-7 26-4V13c-6-3-18-4-26 3z" fill="#fff6e3" stroke="#c9a04e" stroke-width="2.5"/>
+      <path d="M32 16v39" stroke="#c9a04e" stroke-width="2.5"/>
+      <path d="M13 23h12M13 31h12M13 39h9" stroke="#1f4d36" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M45 40c-10-6-5-15 0-8 5-7 10 2 0 8z" fill="#8e1f34"/>
+    </symbol>
+    <symbol id="i-regalo" viewBox="0 0 64 64">
+      <rect x="10" y="30" width="44" height="28" rx="3" fill="#8e1f34"/>
+      <rect x="6" y="20" width="52" height="12" rx="3" fill="#b52d45"/>
+      <rect x="28" y="20" width="8" height="38" fill="#f2cd6b"/>
+      <path d="M32 20C20 4 8 16 32 20c24-4 12-16 0 0z" fill="none" stroke="#f2cd6b" stroke-width="4" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-campana" viewBox="0 0 64 64">
+      <path d="M32 8c-13 0-16 12-16 22 0 9-3 13-7 17h46c-4-4-7-8-7-17 0-10-3-22-16-22z" fill="#f2cd6b" stroke="#a87f2f" stroke-width="2.5"/>
+      <circle cx="32" cy="53" r="5" fill="#a87f2f"/>
+      <path d="M32 12c-8-9-18-3-10 1 4 2 10-1 10-1zm0 0c8-9 18-3 10 1-4 2-10-1-10-1z" fill="#8e1f34"/>
+    </symbol>
+    <symbol id="i-reno" viewBox="0 0 64 64">
+      <path d="M22 22C12 18 10 10 12 5M16 14L7 13M42 22c10-4 12-12 10-17M48 14l9-1" fill="none" stroke="#6b4426" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="16" cy="29" rx="8" ry="4" fill="#a96f43" transform="rotate(25 16 29)"/>
+      <ellipse cx="48" cy="29" rx="8" ry="4" fill="#a96f43" transform="rotate(-25 48 29)"/>
+      <ellipse cx="32" cy="38" rx="17" ry="20" fill="#b97d4e"/>
+      <ellipse cx="32" cy="48" rx="11" ry="9" fill="#f1d9b5"/>
+      <circle cx="25" cy="33" r="3" fill="#2b1a10"/><circle cx="39" cy="33" r="3" fill="#2b1a10"/>
+      <circle cx="32" cy="45" r="5" fill="#c62f3f"/>
+    </symbol>
+    <symbol id="i-estrella" viewBox="0 0 64 64">
+      <path d="M32 5l8 18 19 2-14 13 4 20-17-10-17 10 4-20L5 25l19-2z" fill="#f2cd6b" stroke="#a87f2f" stroke-width="2" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arbol" viewBox="0 0 64 64">
+      <rect x="28" y="50" width="8" height="10" fill="#6b4426"/>
+      <path d="M32 6L18 24h7L12 39h9L8 53h48L43 39h9L39 24h7z" fill="#2f6b4a"/>
+      <circle cx="28" cy="28" r="3" fill="#f2cd6b"/><circle cx="38" cy="38" r="3" fill="#c62f3f"/><circle cx="24" cy="46" r="3" fill="#fff6e3"/>
+    </symbol>
+  </svg>
+
+  <canvas id="nieve" aria-hidden="true"></canvas>
+  <div class="luces" id="luces" aria-hidden="true"></div>
+
+  <button type="button" class="boton-musica" id="botonMusica" aria-pressed="false">
+    <span id="iconoMusica" aria-hidden="true">♫</span> <span id="textoMusica">Reproducir</span>
+  </button>
+
+  <main>
+    <!-- ================= PORTADA ================= -->
+    <section class="seccion activa" id="portada">
+      <header class="titulo-portada">
+        <h1>Una Navidad para ti</h1>
+        <p class="subtitulo">Un pequeño regalo lleno de recuerdos</p>
+        <p class="dedicatoria" id="dedicatoria">Para Juan, con cariño</p>
+      </header>
+
+      <svg class="escena" viewBox="0 0 400 260" role="img" aria-label="Árbol de Navidad con regalos, estrellas y un reno">
+        <ellipse cx="200" cy="262" rx="230" ry="42" fill="#fff6e3"/>
+        <g class="titila" fill="#f2cd6b">
+          <use href="#i-estrella" x="35" y="25" width="24" height="24"/>
+          <use href="#i-estrella" x="335" y="15" width="30" height="30"/>
+          <use href="#i-estrella" x="300" y="90" width="16" height="16"/>
+          <use href="#i-estrella" x="80" y="100" width="14" height="14"/>
+        </g>
+        <rect x="188" y="208" width="24" height="28" fill="#6b4426"/>
+        <path d="M200 30L150 95h24l-48 58h30l-54 62h196l-54-62h30l-48-58h24z" fill="#2f6b4a" stroke="#1c4230" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M168 92q34 22 62 0M148 148q55 35 108-2M128 204q70 34 146-4" fill="none" stroke="#f2cd6b" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>
+        <g class="titila">
+          <circle cx="188" cy="82" r="7" fill="#c62f3f"/><circle cx="218" cy="122" r="7" fill="#f2cd6b"/>
+          <circle cx="170" cy="140" r="7" fill="#fff6e3"/><circle cx="232" cy="176" r="7" fill="#c62f3f"/>
+          <circle cx="164" cy="190" r="7" fill="#f2cd6b"/><circle cx="205" cy="200" r="7" fill="#fff6e3"/>
+        </g>
+        <use href="#i-estrella" x="177" y="4" width="46" height="46"/>
+        <use href="#i-regalo" x="95" y="185" width="62" height="62"/>
+        <use href="#i-regalo" x="245" y="195" width="52" height="52"/>
+        <use href="#i-regalo" x="140" y="212" width="40" height="40"/>
+        <use href="#i-reno" x="300" y="155" width="85" height="85"/>
+        <use href="#i-campana" x="28" y="170" width="54" height="54"/>
+      </svg>
+
+      <nav class="menu" aria-label="Secciones">
+        <a class="boton-menu" href="#carta"><svg><use href="#i-carta"/></svg><span>Una carta para ti</span></a>
+        <a class="boton-menu" href="#calendario"><svg><use href="#i-calendario"/></svg><span>Calendario navideño</span></a>
+        <a class="boton-menu" href="#recuerdos"><svg><use href="#i-fotos"/></svg><span>Nuestros recuerdos</span></a>
+        <a class="boton-menu" href="#amo"><svg><use href="#i-corazon"/></svg><span>Lo que amo de ti</span></a>
+        <a class="boton-menu" href="#historia"><svg><use href="#i-historia"/></svg><span>Nuestra historia</span></a>
+        <a class="boton-menu" href="#sorpresa"><svg><use href="#i-regalo"/></svg><span>Una última sorpresa</span></a>
+      </nav>
+    </section>
+
+    <!-- ================= CARTA ================= -->
+    <section class="seccion" id="carta">
+      <a class="volver" href="#portada">← Volver a la portada</a>
+      <h2>Una carta para ti</h2>
+      <p class="ayuda">Toca el sobre para abrirlo</p>
+      <button type="button" class="sobre" id="sobre" aria-label="Abrir la carta">
+        <span class="sobre-fondo"></span>
+        <span class="sobre-hoja"></span>
+        <span class="sobre-frente"></span>
+        <span class="sobre-solapa"></span>
+        <span class="sobre-sello">♥</span>
+      </button>
+      <article class="carta-papel" id="cartaPapel" hidden></article>
+      <button type="button" class="boton" id="cerrarCarta" hidden>Guardar la carta en el sobre</button>
+    </section>
+
+    <!-- ================= CALENDARIO ================= -->
+    <section class="seccion" id="calendario">
+      <a class="volver" href="#portada">← Volver a la portada</a>
+      <h2>Calendario navideño</h2>
+      <p class="ayuda">24 casillas, 24 detalles. Abre la que quieras. <span id="contador"></span></p>
+      <div class="casillas" id="casillas"></div>
+      <button type="button" class="boton secundario" id="reiniciarCalendario">Cerrar todas las casillas</button>
+    </section>
+
+    <!-- ================= RECUERDOS ================= -->
+    <section class="seccion" id="recuerdos">
+      <a class="volver" href="#portada">← Volver a la portada</a>
+      <h2>Nuestros recuerdos</h2>
+      <p class="ayuda">Usa las flechas o desliza la foto</p>
+      <div class="album">
+        <button type="button" class="flecha" id="fotoAnterior" aria-label="Foto anterior">‹</button>
+        <figure class="polaroid" id="polaroid">
+          <img id="fotoImagen" alt="">
+          <figcaption>
+            <p id="fotoTexto"></p>
+            <time id="fotoFecha"></time>
+          </figcaption>
+        </figure>
+        <button type="button" class="flecha" id="fotoSiguiente" aria-label="Foto siguiente">›</button>
+      </div>
+      <div class="puntos" id="puntos"></div>
+    </section>
+
+    <!-- ================= LO QUE AMO ================= -->
+    <section class="seccion" id="amo">
+      <a class="volver" href="#portada">← Volver a la portada</a>
+      <h2>Lo que amo de ti</h2>
+      <p class="ayuda">Toca cada tarjeta para voltearla</p>
+      <div class="tarjetas" id="tarjetas"></div>
+    </section>
+
+    <!-- ================= HISTORIA ================= -->
+    <section class="seccion" id="historia">
+      <a class="volver" href="#portada">← Volver a la portada</a>
+      <h2>Nuestra historia</h2>
+      <p class="ayuda">Un cuento que seguimos escribiendo</p>
+      <ol class="linea" id="linea"></ol>
+    </section>
+
+    <!-- ================= SORPRESA ================= -->
+    <section class="seccion" id="sorpresa">
+      <a class="volver" href="#portada">← Volver a la portada</a>
+      <h2>Una última sorpresa</h2>
+      <p class="ayuda" id="ayudaRegalo">Toca el regalo</p>
+      <button type="button" class="caja" id="caja" aria-label="Abrir el regalo">
+        <svg viewBox="0 0 220 220">
+          <g class="brillo">
+            <use href="#i-estrella" x="30" y="45" width="30" height="30"/>
+            <use href="#i-corazon" x="90" y="20" width="44" height="44"/>
+            <use href="#i-estrella" x="160" y="50" width="26" height="26"/>
+          </g>
+          <rect x="40" y="110" width="140" height="95" rx="8" fill="#8e1f34"/>
+          <rect x="98" y="110" width="24" height="95" fill="#f2cd6b"/>
+          <g class="tapa">
+            <rect x="30" y="82" width="160" height="34" rx="7" fill="#b52d45"/>
+            <rect x="98" y="82" width="24" height="34" fill="#f2cd6b"/>
+            <path d="M110 82C70 30 30 72 110 82c80-10 40-52 0 0z" fill="none" stroke="#f2cd6b" stroke-width="10" stroke-linejoin="round"/>
+          </g>
+        </svg>
+      </button>
+      <div class="mensaje-final" id="mensajeFinal" hidden></div>
+    </section>
+  </main>
+
+  <!-- Tarjeta del calendario (no es una ventana del navegador) -->
+  <div class="velo" id="velo" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+      <svg class="modal-dibujo"><use id="modalDibujo" href="#i-estrella"/></svg>
+      <h3 id="modalTitulo"></h3>
+      <p id="modalTexto"></p>
+      <button type="button" class="boton" id="cerrarModal">Volver al calendario</button>
+    </div>
+  </div>
+
+  <noscript><p class="ayuda">Activa JavaScript para abrir este regalo.</p></noscript>
+
+  <!-- El orden importa: primero el contenido y las utilidades -->
+  <script src="js/animations.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

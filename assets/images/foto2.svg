@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+<rect width="400" height="500" fill="#1f4d36"/>
+<circle cx="70" cy="70" r="5" fill="#fff6e3"/><circle cx="320" cy="110" r="7" fill="#fff6e3"/><circle cx="260" cy="50" r="4" fill="#fff6e3"/>
+<path d="M200 90L130 210h35L95 320h210l-70-110h35z" fill="#2f6b4a"/><rect x="185" y="320" width="30" height="35" fill="#6b4426"/>
+<circle cx="200" cy="85" r="15" fill="#f2cd6b"/><circle cx="180" cy="220" r="9" fill="#c62f3f"/><circle cx="225" cy="280" r="9" fill="#f2cd6b"/>
+<text x="200" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#fff6e3">Tu foto 2 aquí</text>
+</svg>
