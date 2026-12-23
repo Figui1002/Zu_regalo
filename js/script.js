@@ -2,10 +2,10 @@
    TEXTOS EDITABLES: carta, calendario, tarjetas y mensaje final
    ===================================================== */
 const CARTA = {
-  saludo: 'Mi querido Juan:',
+  saludo: 'Amor de mi vida:',
   parrafos: [
-    'Llegó la Navidad y quise regalarte algo hecho especialmente para ti: un rinconcito donde guardar lo que siento.',
-    'Gracias por tu cariño, por escucharme, por acompañarme y por hacer más bonitos los días comunes. A tu lado he aprendido que los detalles pequeños pueden significarlo todo.',
+    'Esta Navidad quise prepararte algo diferente y especial para ti, para hacerte recordar lo mucho que significas para mí.',
+    'Gracias por estar conmigo en todo momento, por hacer que mis dias sean los mejores, aunque a veces me hagas renegar. Incluso cuando el tiempo es corto es el mejor si es a tu lado.',
     'Deseo que esta Navidad te llene de paz y alegría, que el nuevo año te acerque a tus sueños y que sigamos celebrando juntos muchos momentos más.'
   ],
   firma: 'Con todo mi amor'
@@ -46,18 +46,18 @@ const CUALIDADES = [
   ['Comprensivo', 'Me escuchas sin juzgar y buscas entenderme.'],
   // Cambia estas dos o agrega más copiando una línea
   ['Divertido', 'Tienes el don de sacarme una sonrisa.'],
-  ['Mi compañero', 'Caminas a mi lado en los días buenos y en los difíciles.']
+  ['Mi compañero', 'Caminas a mi lado en los días buenos y malos.']
 ];
 
 const MENSAJE_FINAL = {
-  titulo: '¡Feliz Navidad, Juan!',
+  titulo: '¡Feliz Navidad, Amor mío!',
   texto: 'Este regalo termina aquí, pero nuestra historia sigue.',
   frase: 'Gracias por formar parte de mis días, por los momentos bonitos y también por seguir construyendo recuerdos conmigo. Esta Navidad, uno de mis regalos favoritos es tenerte en mi vida.'
 };
 
 /* Música: copia tu canción en assets/music/ con este nombre.
    Si no existe, suena una melodía original suave. */
-const ARCHIVO_MUSICA = 'assets/music/musica.mp3';
+const ARCHIVO_MUSICA = 'assets/music/Everybody Loves Somebody - Dean Martin _ Sub. Español(MP3_160K).mp3.mpeg';
 
 (function () {
   'use strict';
